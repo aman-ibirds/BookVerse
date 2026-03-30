@@ -1,0 +1,204 @@
+<template>
+  <header class="bv-header">
+    <div class="utility-row slds-grid slds-grid_align-spread slds-grid_vertical-align-center">
+      <div class="utility-links slds-grid slds-grid_vertical-align-center">
+        <template for:each={utilityLinks} for:item="link">
+          <button
+            key={link.id}
+            class="utility-link"
+            data-type={link.type}
+            data-target={link.target}
+            data-url={link.url}
+            onclick={handleNavigate}
+          >
+            {link.label}
+          </button>
+        </template>
+      </div>
+      <template if:true={isLoggedIn}>
+        <button class="utility-link utility-profile" onclick={handleProfile}>{labels.myLibrary}</button>
+      </template>
+    </div>
+
+    <div class="main-row slds-grid slds-grid_vertical-align-center">
+      <lightning-button-icon
+        class="mobile-toggle"
+        icon-name={mobileMenuIcon}
+        alternative-text={mobileMenuAlternativeText}
+        variant="border-filled"
+        onclick={toggleMobileMenu}
+      ></lightning-button-icon>
+
+      <button class="brand" data-type="namedPage" data-target="Home" onclick={handleNavigate}>
+        <template if:true={hasLogo}>
+          <img src={logoUrl} alt={labels.logoAlt} class="logo" />
+        </template>
+        <span class="brand-copy">
+          <span class="brand-mark">{labels.bookVerse}</span>
+          <span class="brand-tagline">{labels.headerTagline}</span>
+        </span>
+      </button>
+
+      <nav class="desktop-nav" aria-label={labels.menuToggle}>
+        <template for:each={menuItems} for:item="item">
+          <div key={item.id} class="desktop-item">
+            <button class="nav-btn" data-type={item.type} data-target={item.target} data-url={item.url} onclick={handleNavigate}>
+              {item.label}
+            </button>
+
+            <template if:true={item.hasChildren}>
+              <div class="dropdown">
+                <template for:each={item.children} for:item="child">
+                  <div key={child.id} class="dropdown-group">
+                    <template if:false={child.hasChildren}>
+                      <button class="dropdown-link" data-type={child.type} data-target={child.target} data-url={child.url} onclick={handleNavigate}>{child.label}</button>
+                    </template>
+                    <template if:true={child.hasChildren}>
+                      <p class="dropdown-title">{child.label}</p>
+                      <template for:each={child.children} for:item="grandChild">
+                        <button key={grandChild.id} class="dropdown-link" data-type={grandChild.type} data-target={grandChild.target} data-url={grandChild.url} onclick={handleNavigate}>{grandChild.label}</button>
+                      </template>
+                    </template>
+                  </div>
+                </template>
+              </div>
+            </template>
+          </div>
+        </template>
+      </nav>
+
+      <div class="actions slds-grid slds-grid_vertical-align-center">
+        <label class="search-wrap slds-grid slds-grid_vertical-align-center">
+          <span class="search-icon">{labels.searchIcon}</span>
+          <input
+            type="search"
+            placeholder={labels.searchPlaceholder}
+            value={searchTerm}
+            oninput={handleSearchChange}
+            onkeydown={handleSearchKeydown}
+          />
+          <button class="search-submit" type="button" onclick={handleSearch}>{labels.searchGo}</button>
+        </label>
+        <template if:true={isLoggedIn}>
+          <div class="desktop-item user-menu">
+            <button class="avatar-btn" onclick={toggleUserMenu} aria-expanded={isUserMenuOpen}>
+              <span class="avatar-frame">
+                <template if:true={hasUserAvatar}>
+                  <img src={userAvatar} alt={userDisplayName} class="avatar-image" />
+                </template>
+                <template if:false={hasUserAvatar}>
+                  <span class="avatar-fallback">
+                    <lightning-icon icon-name="standard:user" size="small" alternative-text={labels.defaultAvatarAlt}></lightning-icon>
+                  </span>
+                </template>
+              </span>
+              <span class="avatar-copy">
+                <strong>{userDisplayName}</strong>
+                <span>{accountSubtitle}</span>
+              </span>
+            </button>
+
+            <template if:true={isUserMenuOpen}>
+              <div class={userDropdownClass}>
+                <div class="user-dropdown-header">
+                  <p>{userDisplayName}</p>
+                  <span>{accountSubtitle}</span>
+                </div>
+                <button class="dropdown-link" onclick={handleProfile}>{labels.profile}</button>
+                <button class="dropdown-link" onclick={handleLogout}>{labels.logout}</button>
+              </div>
+            </template>
+          </div>
+        </template>
+        <template if:false={isLoggedIn}>
+          <button class="ghost" data-type="namedPage" data-target="Login" onclick={handleNavigate}>{labels.login}</button>
+          <button class="primary" data-type="namedPage" data-target="Register" onclick={handleNavigate}>{labels.signUp}</button>
+        </template>
+      </div>
+    </div>
+
+    <template if:true={isMobileOpen}>
+      <div class="mobile-panel">
+        <template if:true={isLoggedIn}>
+          <div class="mobile-account-card">
+            <span class="avatar-frame mobile-avatar-frame">
+              <template if:true={hasUserAvatar}>
+                <img src={userAvatar} alt={userDisplayName} class="avatar-image" />
+              </template>
+              <template if:false={hasUserAvatar}>
+                <span class="avatar-fallback">
+                  <lightning-icon icon-name="standard:user" size="small" alternative-text={labels.defaultAvatarAlt}></lightning-icon>
+                </span>
+              </template>
+            </span>
+            <div class="mobile-account-copy">
+              <strong>{userDisplayName}</strong>
+              <span>{accountSubtitle}</span>
+            </div>
+          </div>
+        </template>
+
+        <div class="mobile-search">
+          <label class="search-wrap mobile-search-wrap slds-grid slds-grid_vertical-align-center">
+            <span class="search-icon">{labels.searchIcon}</span>
+            <input
+              type="search"
+              placeholder={labels.searchPlaceholder}
+              value={searchTerm}
+              oninput={handleSearchChange}
+              onkeydown={handleSearchKeydown}
+            />
+            <button class="search-submit" type="button" onclick={handleSearch}>{labels.searchGo}</button>
+          </label>
+        </div>
+
+        <template for:each={menuItems} for:item="item">
+          <div key={item.id} class="mobile-item">
+            <div class="mobile-top-row">
+              <button class="mobile-link" data-type={item.type} data-target={item.target} data-url={item.url} onclick={handleNavigate}>{item.label}</button>
+              <template if:true={item.hasChildren}>
+                <lightning-button-icon
+                  class="mobile-expand"
+                  icon-name={item.mobileIcon}
+                  alternative-text={labels.expandSection}
+                  variant="border-filled"
+                  data-id={item.id}
+                  onclick={toggleItem}
+                ></lightning-button-icon>
+              </template>
+            </div>
+
+            <template if:true={item.openMobile}>
+              <div class="mobile-children">
+                <template for:each={item.children} for:item="child">
+                  <div key={child.id} class="mobile-child-block">
+                    <template if:false={child.hasChildren}>
+                      <button class="mobile-child-link" data-type={child.type} data-target={child.target} data-url={child.url} onclick={handleNavigate}>{child.label}</button>
+                    </template>
+                    <template if:true={child.hasChildren}>
+                      <p class="mobile-child-title">{child.label}</p>
+                      <template for:each={child.children} for:item="grandChild">
+                        <button key={grandChild.id} class="mobile-child-link" data-type={grandChild.type} data-target={grandChild.target} data-url={grandChild.url} onclick={handleNavigate}>{grandChild.label}</button>
+                      </template>
+                    </template>
+                  </div>
+                </template>
+              </div>
+            </template>
+          </div>
+        </template>
+
+        <div class="mobile-auth">
+          <template if:true={isLoggedIn}>
+            <button class="mobile-auth-btn secondary" onclick={handleProfile}>{labels.myLibrary}</button>
+            <button class="mobile-auth-btn" onclick={handleLogout}>{labels.logout}</button>
+          </template>
+          <template if:false={isLoggedIn}>
+            <button class="mobile-auth-btn secondary" data-type="namedPage" data-target="Login" onclick={handleNavigate}>{labels.login}</button>
+            <button class="mobile-auth-btn" data-type="namedPage" data-target="Register" onclick={handleNavigate}>{labels.signUp}</button>
+          </template>
+        </div>
+      </div>
+    </template>
+  </header>
+</template>

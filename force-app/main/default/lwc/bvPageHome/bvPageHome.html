@@ -1,0 +1,123 @@
+<template>
+  <div class="bv-home-page">
+    <section class="hero">
+      <div class="hero-inner">
+        <p class="hero-kicker">{labels.heroKicker}</p>
+        <h1>{labels.heroTitle}</h1>
+        <p>{labels.heroBody}</p>
+        <div class="hero-stats">
+          <article>
+            <strong>{heroCount}</strong>
+            <span>{labels.statBooksLabel}</span>
+          </article>
+          <article>
+            <strong>{featuredBookTitle}</strong>
+            <span>{labels.statFeaturedLabel}</span>
+          </article>
+          <article>
+            <strong>{labels.statReadersTitle}</strong>
+            <span>{labels.statReadersLabel}</span>
+          </article>
+        </div>
+        <div class="hero-actions">
+          <lightning-button variant="brand" label={labels.primaryCta} onclick={goBooks}></lightning-button>
+          <lightning-button variant="neutral" label={labels.secondaryCta} onclick={goRegister}></lightning-button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <c-bv-common-section-header title={labels.interestTitle} subtitle={labels.interestSubtitle}></c-bv-common-section-header>
+
+      <div class="feature-grid">
+        <template for:each={readerSections} for:item="item">
+          <c-bv-common-card key={item.id} card-type="feature" card-data={item}></c-bv-common-card>
+        </template>
+      </div>
+    </section>
+
+    <section class="section">
+      <c-bv-common-section-header title={labels.shelfTitle} subtitle={labels.shelfSubtitle}></c-bv-common-section-header>
+
+      <template if:true={hasSpotlightBooks}>
+        <div class="book-grid">
+          <template for:each={spotlightBooks} for:item="book">
+            <c-bv-common-card key={book.id} card-type="book" card-data={book} action-label={labels.readDetails} oncardaction={openBook}></c-bv-common-card>
+          </template>
+        </div>
+        <div class="section-action">
+          <lightning-button variant="neutral" label={labels.viewMoreBooks} onclick={goBooks}></lightning-button>
+        </div>
+      </template>
+
+      <template if:true={showEmptyState}>
+        <div class="empty-state">
+          <p>{emptyStateMessage}</p>
+        </div>
+      </template>
+    </section>
+
+    <section class="section">
+      <c-bv-common-section-header title={labels.valueTitle} subtitle={labels.valueSubtitle}></c-bv-common-section-header>
+      <div class="feature-grid">
+        <template for:each={valueItems} for:item="item">
+          <c-bv-common-card key={item.id} card-type="feature" card-data={item}></c-bv-common-card>
+        </template>
+      </div>
+    </section>
+
+    <section class="section">
+      <c-bv-common-section-header title={labels.planTitle} subtitle={labels.planSubtitle}></c-bv-common-section-header>
+
+      <div class="plan-grid">
+        <template for:each={planItems} for:item="plan">
+          <c-bv-common-card
+            key={plan.id}
+            card-type="plan"
+            card-data={plan}
+            action-label={labels.subscribeNow}
+            oncardaction={handleSelectPlan}
+          ></c-bv-common-card>
+        </template>
+      </div>
+    </section>
+
+    <template if:true={isConfirmModalOpen}>
+      <section class="slds-modal slds-fade-in-open" role="dialog" aria-modal="true" tabindex="-1">
+        <div class="slds-modal__container">
+          <header class="slds-modal__header">
+            <h2 class="slds-text-heading_medium">{labels.subscribeModalHeading}</h2>
+            <p class="slds-m-top_x-small">{labels.subscribeModalSubheading}</p>
+          </header>
+          <div class="slds-modal__content slds-p-around_medium">
+            <article class="confirm-plan-card">
+              <div class="confirm-plan-top">
+                <h3>{selectedPlanTitle}</h3>
+                <span>{selectedPlanPrice}</span>
+              </div>
+              <p>{selectedPlanDescription}</p>
+              <template if:true={selectedPlanHighlights}>
+                <ul>
+                  <template for:each={selectedPlanHighlights} for:item="item">
+                    <li key={item}>{item}</li>
+                  </template>
+                </ul>
+              </template>
+            </article>
+          </div>
+          <footer class="slds-modal__footer">
+            <lightning-button label={labels.cancel} onclick={closeConfirmModal}></lightning-button>
+            <lightning-button
+              variant="brand"
+              label={labels.subscribeConfirmAction}
+              onclick={confirmSelectedPlan}
+              disabled={isSubscribing}
+              class="slds-m-left_small"
+            ></lightning-button>
+          </footer>
+        </div>
+      </section>
+      <div class="slds-backdrop slds-backdrop_open"></div>
+    </template>
+  </div>
+</template>

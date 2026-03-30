@@ -1,0 +1,149 @@
+{
+  "type" : "sfdc_cms__view",
+  "title" : "News Detail",
+  "contentBody" : {
+    "component" : {
+      "children" : [ {
+        "children" : [ {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "none",
+            "dxpStyle" : { },
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "none",
+            "sectionColumnGutterWidth" : "0rem",
+            "sectionConfig" : "{\"UUID\":\"2adb7bee-a0bd-49bb-932d-e09480f53aea\",\"columns\":[{\"UUID\":\"2d93f8af-c472-4943-adc2-37bb2732247f\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":[]}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "columnGutterWidth" : "",
+                "columnMinHeight" : "",
+                "columnVerticalAlign" : "flex-start",
+                "dxpStyle" : { },
+                "layoutDirectionDesktop" : "row",
+                "layoutDirectionMobile" : "column",
+                "layoutDirectionTablet" : "column",
+                "sectionConfig" : "{\"UUID\":\"8e59c6ea-c798-4798-b6b0-f7cf3cb220ce\",\"columns\":[{\"UUID\":\"c07a8278-dbef-4c0e-86a5-5238077e39fa\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"4\",\"seedComponents\":[]},{\"UUID\":\"33cede6d-8e3b-41aa-b97f-d8402ec8c332\",\"columnName\":\"Column 2\",\"columnKey\":\"col2\",\"columnWidth\":\"8\",\"seedComponents\":[]}]}"
+              },
+              "children" : [ {
+                "children" : [ {
+                  "attributes" : {
+                    "alignment" : "center",
+                    "dxpStyle" : { },
+                    "fit" : "contain",
+                    "height" : 360,
+                    "imageInfo" : "{\"imageInfoV1\":{\"url\":\"{!Item.contentBody.bannerImage.url}\",\"altText\":\"{!Item.title}\",\"contentKey\":\"\",\"contentType\":null}}",
+                    "overlayColor" : "",
+                    "position" : "center center",
+                    "width" : 100
+                  },
+                  "definition" : "dxp_base:image",
+                  "id" : "3228c9ac-00fc-4a37-a40c-6835747ac772",
+                  "type" : "component"
+                } ],
+                "id" : "c07a8278-dbef-4c0e-86a5-5238077e39fa",
+                "name" : "col1",
+                "title" : "Column 1",
+                "type" : "region"
+              }, {
+                "children" : [ {
+                  "attributes" : {
+                    "dxpStyle" : { },
+                    "text" : "{!Item.title}",
+                    "textAlign" : "left",
+                    "textDisplayInfo" : "{\"textStyle\":\"heading-large\",\"headingTag\":\"h1\",\"enableOverride\":false}"
+                  },
+                  "definition" : "dxp_base:textBlock",
+                  "id" : "04cebb94-0a14-4917-8169-1d8bcf6c4079",
+                  "type" : "component"
+                }, {
+                  "attributes" : {
+                    "dxpStyle" : { },
+                    "text" : "{!Label.c.BvBookDetailSubheading}",
+                    "textAlign" : "left",
+                    "textDisplayInfo" : "{\"textStyle\":\"heading-small\",\"headingTag\":\"h2\",\"enableOverride\":false}"
+                  },
+                  "definition" : "dxp_base:textBlock",
+                  "id" : "f522315c-3603-4e49-a6b8-816901f37075",
+                  "type" : "component"
+                }, {
+                  "attributes" : {
+                    "dxpStyle" : { },
+                    "text" : "{!Item.contentBody.body}",
+                    "textAlign" : "left",
+                    "textDisplayInfo" : "{\"textStyle\":\"body-regular\",\"headingTag\":\"p\",\"enableOverride\":false}"
+                  },
+                  "definition" : "dxp_base:textBlock",
+                  "id" : "cffb3caa-af2c-4214-98ef-9c66e70f4867",
+                  "type" : "component"
+                }, {
+                  "attributes" : {
+                    "alignment" : "left",
+                    "dxpStyle" : { },
+                    "size" : "standard",
+                    "stretch" : "standard",
+                    "text" : "{!Label.c.BvBookDetailPrimaryCta}",
+                    "type" : "primary",
+                    "url" : "{\"linkInfo\":{\"pageReference\":{\"type\":\"comm__namedPage\",\"attributes\":{\"name\":\"Register\"}}}}"
+                  },
+                  "definition" : "dxp_base:button",
+                  "id" : "185953a5-a972-4819-80bf-f45733a74e5f",
+                  "type" : "component"
+                } ],
+                "id" : "33cede6d-8e3b-41aa-b97f-d8402ec8c332",
+                "name" : "col2",
+                "title" : "Column 2",
+                "type" : "region"
+              } ],
+              "definition" : "dxp_layout:columns",
+              "id" : "d6a17d7a-6022-43dd-b0c9-40f4517db9c4",
+              "type" : "component"
+            } ],
+            "id" : "2d93f8af-c472-4943-adc2-37bb2732247f",
+            "name" : "col1",
+            "title" : "Column 1",
+            "type" : "region"
+          } ],
+          "customCssClasses" : "bv-book-detail-section",
+          "definition" : "community_layout:section",
+          "id" : "2adb7bee-a0bd-49bb-932d-e09480f53aea",
+          "type" : "component"
+        } ],
+        "id" : "fdb77c99-f1a9-41ed-b82a-63f62cc46e9a",
+        "name" : "content",
+        "title" : "Content",
+        "type" : "region"
+      }, {
+        "children" : [ {
+          "attributes" : {
+            "customHeadTags" : "",
+            "description" : "",
+            "dxpStyle" : { },
+            "pageTitle" : "{!Content.contentTypeLabel}.{!Content.title}",
+            "recordId" : "{!recordId}"
+          },
+          "definition" : "community_builder:seoAssistant",
+          "id" : "ac626126-9f62-4c78-a022-1c208aeb8136",
+          "type" : "component"
+        } ],
+        "id" : "5533d68f-5d9e-4670-bb9b-c77b7ee17070",
+        "name" : "sfdcHiddenRegion",
+        "title" : "sfdcHiddenRegion",
+        "type" : "region"
+      } ],
+      "definition" : "community_layout:sldsFlexibleLayout",
+      "id" : "563db342-fb25-4c36-8290-55f3e4740b6c",
+      "type" : "component"
+    },
+    "dataProviders" : [ ],
+    "themeLayoutType" : "Inner",
+    "viewType" : "managed-content-sfdc_cms__news"
+  },
+  "urlName" : "news-detail"
+}

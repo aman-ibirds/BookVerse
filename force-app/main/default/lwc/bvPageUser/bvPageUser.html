@@ -1,0 +1,170 @@
+<template>
+  <div class="user-page">
+    <c-bv-common-section-header title={labels.heading} subtitle={labels.subheading}></c-bv-common-section-header>
+
+    <template if:true={isGuest}>
+      <div class="state-card">
+        <p>{guestMessage}</p>
+      </div>
+    </template>
+
+    <template if:false={isGuest}>
+      <template if:true={loadError}>
+        <div class="state-card">
+          <p>{loadError}</p>
+        </div>
+      </template>
+
+      <template if:true={hasUserRecord}>
+        <section class="profile-hero">
+          <div class="hero-copy">
+            <p class="profile-kicker">{labels.heroKicker}</p>
+            <h2>{labels.heroTitle}</h2>
+            <p class="profile-copy">{labels.heroBody}</p>
+            <div class="profile-pill-group">
+              <span class="profile-pill">{subscriptionPlanName}</span>
+              <span class="profile-pill">{subscriptionStatus}</span>
+              <span class="profile-pill">{labels.renewsPrefix} {subscriptionRenewalDate}</span>
+            </div>
+          </div>
+
+          <div class="hero-metrics">
+            <template for:each={membershipMetrics} for:item="metric">
+              <article key={metric.id}>
+                <span class="metric-label">{metric.label}</span>
+                <strong>{metric.value}</strong>
+              </article>
+            </template>
+          </div>
+        </section>
+
+        <div class="profile-layout">
+          <aside class="profile-sidebar">
+            <section class="profile-card profile-summary">
+              <div class="avatar-shell">
+                <template if:true={avatarUrl}>
+                  <img src={avatarUrl} alt={displayName} class="avatar-image" />
+                </template>
+                <template if:false={avatarUrl}>
+                  <div class="avatar-fallback">
+                    <lightning-icon icon-name="standard:user" size="large" alternative-text={labels.avatarFallbackAlt}></lightning-icon>
+                  </div>
+                </template>
+              </div>
+
+              <h3>{displayName}</h3>
+              <p class="summary-line">{formState.email}</p>
+              <p class="summary-line">{phoneDisplay}</p>
+              <p class="summary-line summary-username">{username}</p>
+
+              <div class="upload-field">
+                <lightning-file-upload
+                  label={uploadLabel}
+                  name="profileAvatarUploader"
+                  record-id={avatarUploadRecordId}
+                  accept={acceptedAvatarFormats}
+                  title={uploadLabel}
+                  disabled={avatarUploadDisabled}
+                  onuploadfinished={handleAvatarUploadFinished}
+                ></lightning-file-upload>
+                <p class="upload-help">{uploadHelpText}</p>
+              </div>
+
+              <div class="reader-badge">
+                <span>{readerBadge}</span>
+              </div>
+            </section>
+
+            <section class="profile-card note-stack">
+              <h3>{labels.notesTitle}</h3>
+              <template for:each={profileHighlights} for:item="item">
+                <article key={item.id} class="note-card">
+                  <h4>{item.title}</h4>
+                  <p>{item.description}</p>
+                </article>
+              </template>
+            </section>
+          </aside>
+
+          <main class="profile-main">
+            <section class="profile-card profile-form-card">
+              <div class="card-heading">
+                <h3>{labels.subscriptionSectionTitle}</h3>
+                <p>{labels.subscriptionSectionBody}</p>
+              </div>
+
+              <template if:true={hasSubscription}>
+                <lightning-record-view-form record-id={subscriptionId} object-api-name="Subscription__c">
+                  <div class="detail-grid">
+                    <lightning-output-field field-name="Product__c"></lightning-output-field>
+                    <lightning-output-field field-name="Status__c"></lightning-output-field>
+                    <lightning-output-field field-name="Billing_Cycle__c"></lightning-output-field>
+                    <lightning-output-field field-name="Amount__c"></lightning-output-field>
+                    <lightning-output-field field-name="Payment_Status__c"></lightning-output-field>
+                    <lightning-output-field field-name="Start_Date__c"></lightning-output-field>
+                    <lightning-output-field field-name="End_Date__c"></lightning-output-field>
+                    <lightning-output-field field-name="Next_Billing_Date__c"></lightning-output-field>
+                  </div>
+                </lightning-record-view-form>
+              </template>
+
+              <template if:false={hasSubscription}>
+                <div class="readonly-panel">
+                  <p class="panel-label">{labels.noActivePlanLabel}</p>
+                  <p class="panel-value">{labels.noActivePlanValue}</p>
+                </div>
+              </template>
+            </section>
+
+            <section class="profile-card profile-form-card">
+              <div class="card-heading">
+                <h3>{labels.profileSectionTitle}</h3>
+                <p>{labels.profileSectionBody}</p>
+              </div>
+
+              <div class="detail-grid">
+                <lightning-input
+                  type="text"
+                  name="firstName"
+                  label={labels.firstNameLabel}
+                  value={formState.firstName}
+                  onchange={handleInputChange}
+                ></lightning-input>
+                <lightning-input
+                  type="text"
+                  name="lastName"
+                  label={labels.lastNameLabel}
+                  value={formState.lastName}
+                  onchange={handleInputChange}
+                ></lightning-input>
+                <lightning-input
+                  type="email"
+                  name="email"
+                  label={labels.emailLabel}
+                  value={formState.email}
+                  onchange={handleInputChange}
+                ></lightning-input>
+                <lightning-input
+                  type="tel"
+                  name="phone"
+                  label={labels.phoneLabel}
+                  value={formState.phone}
+                  onchange={handleInputChange}
+                ></lightning-input>
+              </div>
+
+              <div class="form-actions">
+                <lightning-button
+                  variant="brand"
+                  label={labels.saveChanges}
+                  onclick={handleSave}
+                  disabled={isSaving}
+                ></lightning-button>
+              </div>
+            </section>
+          </main>
+        </div>
+      </template>
+    </template>
+  </div>
+</template>

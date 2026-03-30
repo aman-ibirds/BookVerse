@@ -1,0 +1,112 @@
+{
+  "type" : "sfdc_cms__view",
+  "title" : "Register",
+  "contentBody" : {
+    "component" : {
+      "children" : [ {
+        "children" : [ {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "none",
+            "dxpStyle" : { },
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "none",
+            "sectionColumnGutterWidth" : "0rem",
+            "sectionConfig" : "{\"UUID\":\"6b308b35-18de-4743-924f-9863e1863c8c\",\"columns\":[{\"UUID\":\"4ebc414d-6234-4a95-931b-756b9034f2e4\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":null}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "dxpStyle" : { },
+                "text" : "{!Label.c.BvRegisterHeading}",
+                "textAlign" : "center",
+                "textDisplayInfo" : "{\"textStyle\":\"heading-medium\",\"headingTag\":\"h1\",\"enableOverride\":false}"
+              },
+              "definition" : "dxp_base:textBlock",
+              "id" : "01990376-3f68-492a-8aa9-8c172d141c9a",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "dxpStyle" : { },
+                "text" : "Create your BookVerse account to start reading online, save favorites, and explore more books at your own pace.",
+                "textAlign" : "center",
+                "textDisplayInfo" : "{\"textStyle\":\"body-regular\",\"headingTag\":\"p\",\"enableOverride\":true}"
+              },
+              "definition" : "dxp_base:textBlock",
+              "id" : "6fca3d12-16b6-4956-9f15-4df3cf6b77f3",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "alignment" : "center",
+                "dxpStyle" : { },
+                "imageInfo" : "",
+                "imageInfoMobile" : "",
+                "logoWidth" : 120
+              },
+              "definition" : "dxp_content_layout:siteLogo",
+              "id" : "9f7b04ce-d8bd-43be-afc6-1e55d732a838",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "cancelLinkLabel" : "{!Label.c.BvAuthAlreadyAccount}",
+                "confirmPasswordLabel" : "{!Label.c.BvAuthConfirmPassword}",
+                "dxpStyle" : { },
+                "emailLabel" : "{!Label.c.BvAuthEmail}",
+                "firstnameLabel" : "{!Label.c.BvAuthFirstName}",
+                "includePasswordField" : true,
+                "lastnameLabel" : "{!Label.c.BvAuthLastName}",
+                "passwordLabel" : "{!Label.c.BvAuthCreatePassword}",
+                "regConfirmUrl" : "./CheckPasswordResetEmail",
+                "submitButtonLabel" : "{!Label.c.BvAuthSignUp}"
+              },
+              "definition" : "community_login:selfRegister",
+              "id" : "73be01e5-b60a-48ad-bcc7-6eb3e680ea3c",
+              "type" : "component"
+            } ],
+            "id" : "4ebc414d-6234-4a95-931b-756b9034f2e4",
+            "name" : "col1",
+            "title" : "Column 1",
+            "type" : "region"
+          } ],
+          "customCssClasses" : "bv-auth-section bv-auth-register",
+          "definition" : "community_layout:section",
+          "id" : "6b308b35-18de-4743-924f-9863e1863c8c",
+          "type" : "component"
+        } ],
+        "id" : "aa1fe37d-cb97-4cc7-8f9c-fd1bee0aadc5",
+        "name" : "content",
+        "title" : "Content",
+        "type" : "region"
+      }, {
+        "children" : [ {
+          "attributes" : {
+            "customHeadTags" : "",
+            "description" : "",
+            "dxpStyle" : { },
+            "pageTitle" : "{!Label.c.BvRegisterPageTitle}",
+            "recordId" : "{!recordId}"
+          },
+          "definition" : "community_builder:seoAssistant",
+          "id" : "2c6cc7a3-29d5-4fdb-a6b1-0926d250a842",
+          "type" : "component"
+        } ],
+        "id" : "ecb38518-1791-43b4-8954-a324e4026e95",
+        "name" : "sfdcHiddenRegion",
+        "title" : "sfdcHiddenRegion",
+        "type" : "region"
+      } ],
+      "definition" : "community_layout:sldsFlexibleLayout",
+      "id" : "868ac81a-ca14-4d0f-bf24-f07ff2c9c0f9",
+      "type" : "component"
+    },
+    "dataProviders" : [ ],
+    "themeLayoutType" : "Inner",
+    "viewType" : "self-register"
+  },
+  "urlName" : "register"
+}

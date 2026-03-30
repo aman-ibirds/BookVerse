@@ -1,0 +1,71 @@
+{
+  "type" : "sfdc_cms__view",
+  "title" : "Books",
+  "contentBody" : {
+    "component" : {
+      "children" : [ {
+        "children" : [ {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "dxpStyle" : { },
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"bfbb7498-c30e-43fd-8a03-34e4e5c6016d\",\"columns\":[{\"UUID\":\"fa9ecbfb-91b5-4a13-9ca5-5f7d203903d5\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":[]}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "dxpStyle" : { }
+              },
+              "definition" : "c:bvPageBooks",
+              "id" : "2e571c65-2db6-4c2c-b775-f73c09532201",
+              "type" : "component"
+            } ],
+            "id" : "fa9ecbfb-91b5-4a13-9ca5-5f7d203903d5",
+            "name" : "col1",
+            "title" : "Column 1",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "bfbb7498-c30e-43fd-8a03-34e4e5c6016d",
+          "type" : "component"
+        } ],
+        "id" : "5da4f093-0430-40a0-ada3-01644ab4e4c7",
+        "name" : "content",
+        "title" : "Content",
+        "type" : "region"
+      }, {
+        "children" : [ {
+          "attributes" : {
+            "customHeadTags" : "",
+            "description" : "",
+            "dxpStyle" : { },
+            "pageTitle" : "{!Label.c.BvBooksPageTitle}",
+            "recordId" : "{!recordId}"
+          },
+          "definition" : "community_builder:seoAssistant",
+          "id" : "2daa38c2-d306-4e24-a384-385f38082a05",
+          "type" : "component"
+        } ],
+        "id" : "8522f31c-c7e1-4527-8d45-ff064d1e8c7f",
+        "name" : "sfdcHiddenRegion",
+        "title" : "sfdcHiddenRegion",
+        "type" : "region"
+      } ],
+      "definition" : "community_layout:sldsFlexibleLayout",
+      "id" : "e8832ceb-55f3-4644-9786-a599b48463b0",
+      "type" : "component"
+    },
+    "dataProviders" : [ ],
+    "themeLayoutType" : "Inner",
+    "viewType" : "custom-books"
+  },
+  "urlName" : "books"
+}

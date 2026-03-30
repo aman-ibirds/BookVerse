@@ -1,0 +1,111 @@
+{
+  "type" : "sfdc_cms__view",
+  "title" : "Login",
+  "contentBody" : {
+    "component" : {
+      "children" : [ {
+        "children" : [ {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "none",
+            "dxpStyle" : { },
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "none",
+            "sectionColumnGutterWidth" : "0rem",
+            "sectionConfig" : "{\"UUID\":\"3f071184-5280-4569-898c-5e3dcdcb2bbd\",\"columns\":[{\"UUID\":\"7369e4a2-1bc3-4a17-9800-b9c6edd1fb87\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":null}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "dxpStyle" : { },
+                "text" : "{!Label.c.BvLoginHeading}",
+                "textAlign" : "center",
+                "textDisplayInfo" : "{\"textStyle\":\"heading-medium\",\"headingTag\":\"h1\",\"enableOverride\":false}"
+              },
+              "definition" : "dxp_base:textBlock",
+              "id" : "abe2b8b8-4808-452b-b79e-5af82bac3187",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "dxpStyle" : { },
+                "text" : "Pick up where you left off and return to your saved books, favorite genres, and latest reads.",
+                "textAlign" : "center",
+                "textDisplayInfo" : "{\"textStyle\":\"body-regular\",\"headingTag\":\"p\",\"enableOverride\":true}"
+              },
+              "definition" : "dxp_base:textBlock",
+              "id" : "bc1d4d32-0996-4f70-84fa-3e2dbcbf1001",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "alignment" : "center",
+                "dxpStyle" : { },
+                "imageInfo" : "",
+                "imageInfoMobile" : "",
+                "logoWidth" : 120
+              },
+              "definition" : "dxp_content_layout:siteLogo",
+              "id" : "2c040d8e-1786-4047-8562-f8cb7b970cbf",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "dxpStyle" : { },
+                "forgotPasswordLabel" : "{!Label.c.BvAuthForgotPassword}",
+                "forgotPasswordUrl" : "/ForgotPassword",
+                "loginButtonLabel" : "{!Label.c.BvAuthLoginButton}",
+                "passwordLabel" : "{!Label.c.BvAuthPassword}",
+                "selfRegisterLabel" : "{!Label.c.BvAuthNotMember}",
+                "selfRegisterUrl" : "/SelfRegister",
+                "startUrl" : "",
+                "usernameLabel" : "{!Label.c.BvAuthUsername}"
+              },
+              "definition" : "community_login:loginForm",
+              "id" : "6231141a-8c1c-43e6-bda4-e9151016f08f",
+              "type" : "component"
+            } ],
+            "id" : "7369e4a2-1bc3-4a17-9800-b9c6edd1fb87",
+            "name" : "col1",
+            "title" : "Column 1",
+            "type" : "region"
+          } ],
+          "customCssClasses" : "bv-auth-section bv-auth-login",
+          "definition" : "community_layout:section",
+          "id" : "3f071184-5280-4569-898c-5e3dcdcb2bbd",
+          "type" : "component"
+        } ],
+        "id" : "61af0e20-3a3f-4731-ac48-eaa3e978561c",
+        "name" : "content",
+        "title" : "Content",
+        "type" : "region"
+      }, {
+        "children" : [ {
+          "attributes" : {
+            "customHeadTags" : "",
+            "description" : "",
+            "dxpStyle" : { },
+            "pageTitle" : "{!Label.c.BvLoginPageTitle}",
+            "recordId" : "{!recordId}"
+          },
+          "definition" : "community_builder:seoAssistant",
+          "id" : "6ff367d8-d69d-4013-91bf-5bbcb75df684",
+          "type" : "component"
+        } ],
+        "id" : "7488ccac-b54d-42f3-b43a-b95f05cbef7c",
+        "name" : "sfdcHiddenRegion",
+        "title" : "sfdcHiddenRegion",
+        "type" : "region"
+      } ],
+      "definition" : "community_layout:sldsFlexibleLayout",
+      "id" : "10802409-7fba-43cd-8416-2cca49c13c5b",
+      "type" : "component"
+    },
+    "dataProviders" : [ ],
+    "themeLayoutType" : "Inner",
+    "viewType" : "login-main"
+  },
+  "urlName" : "login"
+}

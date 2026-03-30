@@ -1,0 +1,80 @@
+.bv-grid {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.columns-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.columns-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.columns-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.columns-6 { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+.columns-8 { grid-template-columns: repeat(8, minmax(0, 1fr)); }
+
+.bv-card {
+  background: #fff;
+  border: 1px solid #d7e3f5;
+  border-radius: 12px;
+  padding: 0.95rem;
+}
+
+.bv-card h3 {
+  margin: 0;
+  color: #032d60;
+  font-size: 1rem;
+}
+
+.bv-card p {
+  margin: 0.45rem 0 0;
+  color: #4f6485;
+  font-size: 0.9rem;
+}
+
+.bv-card.icon {
+  min-height: 120px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 42px;
+  height: 30px;
+  border-radius: 999px;
+  background: #edf4ff;
+  color: #0b5cab;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.bv-card.role {
+  text-align: center;
+}
+
+.avatar {
+  display: block;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  margin: 0 auto 0.65rem;
+  background: linear-gradient(135deg, #9cc6ff, #57a8ff);
+}
+
+@media (max-width: 1200px) {
+  .columns-8 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .columns-6 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .columns-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 768px) {
+  .columns-8,
+  .columns-6,
+  .columns-4,
+  .columns-3,
+  .columns-2 {
+    grid-template-columns: 1fr;
+  }
+}

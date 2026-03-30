@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningMessageChannel xmlns="http://soap.sforce.com/2006/04/metadata">
+    <masterLabel>Bv Subscription Message Channel</masterLabel>
+    <isExposed>true</isExposed>
+    <description>Broadcasts subscription create/update events across BookVerse LWCs.</description>
+    <lightningMessageFields>
+        <fieldName>eventType</fieldName>
+        <description>Message event type.</description>
+    </lightningMessageFields>
+    <lightningMessageFields>
+        <fieldName>subscriptionId</fieldName>
+        <description>Subscription record id.</description>
+    </lightningMessageFields>
+    <lightningMessageFields>
+        <fieldName>planName</fieldName>
+        <description>Subscription plan display name.</description>
+    </lightningMessageFields>
+    <lightningMessageFields>
+        <fieldName>status</fieldName>
+        <description>Subscription status.</description>
+    </lightningMessageFields>
+    <lightningMessageFields>
+        <fieldName>userId</fieldName>
+        <description>User associated with the subscription.</description>
+    </lightningMessageFields>
+    <lightningMessageFields>
+        <fieldName>publishedAt</fieldName>
+        <description>UTC timestamp in ISO format.</description>
+    </lightningMessageFields>
+</LightningMessageChannel>

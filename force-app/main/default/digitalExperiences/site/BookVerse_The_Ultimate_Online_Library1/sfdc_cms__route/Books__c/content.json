@@ -1,0 +1,12 @@
+{
+  "type" : "sfdc_cms__route",
+  "title" : "Books",
+  "contentBody" : {
+    "activeViewId" : "Books",
+    "configurationTags" : [ ],
+    "pageAccess" : "UseParent",
+    "routeType" : "custom-books",
+    "urlPrefix" : "books"
+  },
+  "urlName" : "books"
+}

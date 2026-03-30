@@ -1,0 +1,19 @@
+{
+  "folders": [
+    {
+      "path": "d:/Salesforce/BookVerse"
+    }
+  ],
+  "settings": {
+    "eslint.workingDirectories": [
+      "d:/Salesforce/BookVerse"
+    ],
+    "eslint.validate": [
+      "javascript",
+      "typescript"
+    ],
+    "eslint.options": {
+      "overrideConfigFile": "d:\\Salesforce\\BookVerse\\.eslintrc.json"
+    }
+  }
+}

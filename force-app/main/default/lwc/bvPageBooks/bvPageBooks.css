@@ -1,0 +1,134 @@
+.books-page {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 1.6rem 1.2rem 2rem;
+}
+
+.books-hero,
+.books-controls,
+.books-empty {
+  background: var(--bv-surface, #fff);
+  border: 1px solid var(--bv-border, #d7e3f5);
+  border-radius: var(--bv-radius-lg, 20px);
+  box-shadow: var(--bv-shadow-soft, 0 12px 28px rgba(3, 45, 96, 0.08));
+}
+
+.books-hero {
+  padding: 1.5rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 1rem;
+  align-items: center;
+  background:
+    radial-gradient(circle at top right, rgba(139, 196, 255, 0.22), transparent 36%),
+    var(--bv-surface, #fff);
+}
+
+.books-kicker {
+  margin: 0;
+  color: var(--bv-blue-700, #0b5cab);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.books-hero h1 {
+  margin: 0.45rem 0 0;
+  color: var(--bv-blue-900, #032d60);
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  line-height: 1.1;
+}
+
+.books-hero p {
+  margin: 0.75rem 0 0;
+  color: var(--bv-muted, #4f6485);
+  line-height: 1.7;
+}
+
+.books-controls {
+  margin-top: 1rem;
+  padding: 1.2rem;
+}
+
+.filters-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 0.9rem;
+}
+
+.books-toolbar {
+  margin-top: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.books-toolbar p,
+.books-toolbar span {
+  margin: 0;
+  color: var(--bv-muted-soft, #5f7598);
+  font-weight: 600;
+}
+
+.books-grid {
+  margin-top: 1rem;
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.books-pagination {
+  margin-top: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.9rem;
+}
+
+.books-pagination span {
+  color: var(--bv-blue-900, #032d60);
+  font-weight: 700;
+}
+
+.books-empty {
+  margin-top: 1rem;
+  padding: 1rem 1.1rem;
+}
+
+.books-empty p {
+  margin: 0;
+  color: var(--bv-muted, #4f6485);
+}
+
+@media (max-width: 1024px) {
+  .filters-grid,
+  .books-grid,
+  .books-hero {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .books-hero-cta {
+    display: flex;
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 768px) {
+  .books-page {
+    padding: 1.35rem 1rem 1.8rem;
+  }
+
+  .filters-grid,
+  .books-grid,
+  .books-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .books-toolbar,
+  .books-pagination {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

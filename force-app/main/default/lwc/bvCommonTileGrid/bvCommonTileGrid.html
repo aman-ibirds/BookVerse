@@ -1,0 +1,16 @@
+<template>
+  <div class={gridClass}>
+    <template for:each={normalizedItems} for:item="item">
+      <article key={item.id} class={item.cardClass}>
+        <template if:true={item.badge}>
+          <span class={item.badgeClass}>{item.badge}</span>
+        </template>
+        <template if:true={item.avatar}>
+          <span class={item.avatarClass}></span>
+        </template>
+        <h3>{item.title}</h3>
+        <p>{item.description}</p>
+      </article>
+    </template>
+  </div>
+</template>

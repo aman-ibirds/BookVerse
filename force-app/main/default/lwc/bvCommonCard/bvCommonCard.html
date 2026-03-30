@@ -1,0 +1,45 @@
+<template>
+  <article class={cardClass}>
+    <template if:true={isPlan}>
+      <div class="plan-header">
+        <p class="plan-title">{title}</p>
+        <p class="plan-price">{price}</p>
+      </div>
+      <p class="plan-description">{description}</p>
+      <ul class="plan-list">
+        <template for:each={highlights} for:item="point">
+          <li key={point}>{point}</li>
+        </template>
+      </ul>
+      <lightning-button variant={buttonVariant} label={planActionLabel} onclick={handleAction}></lightning-button>
+    </template>
+
+    <template if:true={isBook}>
+      <div class="book-cover-wrap">
+        <template if:true={hasImage}>
+          <img src={cardData.imageUrl} alt={title} class="book-cover" />
+        </template>
+        <template if:false={hasImage}>
+          <div class="book-cover fallback-cover">
+            <span>BookVerse</span>
+          </div>
+        </template>
+        <span class="book-chip">{category}</span>
+      </div>
+
+      <div class="book-body">
+        <h3>{title}</h3>
+        <p>{description}</p>
+      </div>
+
+      <div class="book-actions">
+        <button class="book-link" onclick={handleAction}>{bookActionLabel}</button>
+      </div>
+    </template>
+
+    <template if:true={isFeature}>
+      <h3>{title}</h3>
+      <p>{description}</p>
+    </template>
+  </article>
+</template>

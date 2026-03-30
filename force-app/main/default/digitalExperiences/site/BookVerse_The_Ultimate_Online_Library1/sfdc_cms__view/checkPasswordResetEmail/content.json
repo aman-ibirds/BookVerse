@@ -1,0 +1,96 @@
+{
+  "type" : "sfdc_cms__view",
+  "title" : "Check Password",
+  "contentBody" : {
+    "component" : {
+      "children" : [ {
+        "children" : [ {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "dxpStyle" : { },
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"576f3e57-029e-4fb5-aa3d-14cfdb303c68\",\"columns\":[{\"UUID\":\"5033d192-ce97-46ed-bb1f-537cf1b8d424\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":null}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "alignment" : "center",
+                "dxpStyle" : { },
+                "imageInfo" : "",
+                "imageInfoMobile" : "",
+                "logoWidth" : 120
+              },
+              "definition" : "dxp_content_layout:siteLogo",
+              "id" : "75c2e8c1-7608-40cc-b54f-a6bb4ff32f21",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "dxpStyle" : { },
+                "text" : "Check your email",
+                "textAlign" : "center",
+                "textDisplayInfo" : "{\"textStyle\":\"heading-medium\",\"headingTag\":\"h1\",\"enableOverride\":false}"
+              },
+              "definition" : "dxp_base:textBlock",
+              "id" : "fca74434-9160-4438-b5b0-3f2733d6b8c0",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "checkEmailMessage" : "Look for a message from BookVerse with your reset link. If it doesn't arrive right away, check your spam or promotions folder.",
+                "dxpStyle" : { },
+                "returnButtonLabel" : "Back to sign in",
+                "titleLabel" : "Your reset link is on the way"
+              },
+              "definition" : "community_login:checkEmail",
+              "id" : "60582c54-5f83-43c9-aa60-610309e9a79b",
+              "type" : "component"
+            } ],
+            "id" : "5033d192-ce97-46ed-bb1f-537cf1b8d424",
+            "name" : "col1",
+            "title" : "Column 1",
+            "type" : "region"
+          } ],
+          "customCssClasses" : "bv-auth-section bv-auth-check-email",
+          "definition" : "community_layout:section",
+          "id" : "576f3e57-029e-4fb5-aa3d-14cfdb303c68",
+          "type" : "component"
+        } ],
+        "id" : "2a87cd3f-d254-4639-8cb7-1228c7174f15",
+        "name" : "content",
+        "title" : "Content",
+        "type" : "region"
+      }, {
+        "children" : [ {
+          "attributes" : {
+            "customHeadTags" : "",
+            "description" : "",
+            "dxpStyle" : { },
+            "pageTitle" : "Check Password",
+            "recordId" : "{!recordId}"
+          },
+          "definition" : "community_builder:seoAssistant",
+          "id" : "a004c9dd-0d14-4790-99cb-01fe9e4b678e",
+          "type" : "component"
+        } ],
+        "id" : "3ffdfab2-de38-428b-9cab-f089e674d5e8",
+        "name" : "sfdcHiddenRegion",
+        "title" : "sfdcHiddenRegion",
+        "type" : "region"
+      } ],
+      "definition" : "community_layout:sldsFlexibleLayout",
+      "id" : "bef42b2c-eb39-4f9f-9938-773cd2fa239e",
+      "type" : "component"
+    },
+    "dataProviders" : [ ],
+    "themeLayoutType" : "Inner",
+    "viewType" : "check-password"
+  },
+  "urlName" : "check-password"
+}

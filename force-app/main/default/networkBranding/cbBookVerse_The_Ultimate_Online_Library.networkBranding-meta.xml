@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<NetworkBranding xmlns="http://soap.sforce.com/2006/04/metadata">
+    <network>BookVerse: The Ultimate Online Library</network>
+    <primaryColor>#573FEA</primaryColor>
+    <primaryComplementColor>#FFFFFF</primaryComplementColor>
+    <quaternaryColor>#F8F7F4</quaternaryColor>
+    <quaternaryComplementColor>#252B3F</quaternaryComplementColor>
+    <secondaryColor>#292563</secondaryColor>
+    <tertiaryColor>#D9F7F6</tertiaryColor>
+    <tertiaryComplementColor>#1C2339</tertiaryComplementColor>
+    <zeronaryColor>#007D79</zeronaryColor>
+    <zeronaryComplementColor>#FFFFFF</zeronaryComplementColor>
+</NetworkBranding>

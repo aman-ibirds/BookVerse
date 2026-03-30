@@ -1,0 +1,71 @@
+<template>
+  <div class="books-page">
+    <section class="books-hero">
+      <div class="books-hero-copy">
+        <p class="books-kicker">BookVerse Library</p>
+        <h1>Find the next book worth your subscription.</h1>
+        <p>
+          Browse the full BookVerse catalog, refine by category, sort the collection, and jump into the titles that
+          best match your reading goals.
+        </p>
+      </div>
+      <div class="books-hero-cta">
+        <lightning-button variant="brand" label="Start Subscription" onclick={handleGoRegister}></lightning-button>
+      </div>
+    </section>
+
+    <section class="books-controls">
+      <div class="filters-grid">
+        <lightning-input
+          type="search"
+          label="Search Books"
+          value={searchTerm}
+          oninput={handleSearchChange}
+        ></lightning-input>
+        <lightning-combobox
+          label="Filter by Category"
+          value={selectedCategory}
+          options={categoryOptions}
+          onchange={handleCategoryChange}
+        ></lightning-combobox>
+        <lightning-combobox
+          label="Sort By"
+          value={sortValue}
+          options={sortOptions}
+          onchange={handleSortChange}
+        ></lightning-combobox>
+      </div>
+
+      <div class="books-toolbar">
+        <p>{resultSummary}</p>
+        <span>{pageSummary}</span>
+      </div>
+    </section>
+
+    <template if:true={hasResults}>
+      <section class="books-grid">
+        <template for:each={paginatedBooks} for:item="book">
+          <c-bv-common-card
+            key={book.id}
+            card-type="book"
+            card-data={book}
+            action-label="Read Details"
+            oncardaction={handleOpenBook}
+          ></c-bv-common-card>
+        </template>
+      </section>
+
+      <div class="books-pagination">
+        <lightning-button label="Previous" onclick={handlePrevious} disabled={disablePrevious}></lightning-button>
+        <span>{pageSummary}</span>
+        <lightning-button label="Next" onclick={handleNext} disabled={disableNext}></lightning-button>
+      </div>
+    </template>
+
+    <template if:true={showEmptyState}>
+      <div class="books-empty">
+        <p>{emptyStateMessage}</p>
+      </div>
+    </template>
+  </div>
+</template>

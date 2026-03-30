@@ -1,0 +1,1248 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<CustomLabels xmlns="http://soap.sforce.com/2006/04/metadata">
+
+    <labels>
+        <fullName>BvHomePlansHeading</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Subscription Plans</shortDescription>
+        <value>Choose the reading membership that fits your pace.</value>
+    </labels>
+    <labels>
+        <fullName>BvPlanStarterTitle</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Starter Reader</shortDescription>
+        <value>Starter Reader</value>
+    </labels>
+    <labels>
+        <fullName>BvPlanStarterBody</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Starter plan details</shortDescription>
+        <value>Read 2 books per month with community highlights and mobile access.</value>
+    </labels>
+    <labels>
+        <fullName>BvPlanStarterCta</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Starter CTA</shortDescription>
+        <value>Start Starter</value>
+    </labels>
+    <labels>
+        <fullName>BvPlanStandardTitle</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Standard Reader</shortDescription>
+        <value>Standard Reader</value>
+    </labels>
+    <labels>
+        <fullName>BvPlanStandardBody</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Standard plan details</shortDescription>
+        <value>Read unlimited standard books, save favorites, and sync across devices.</value>
+    </labels>
+    <labels>
+        <fullName>BvPlanStandardCta</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Standard CTA</shortDescription>
+        <value>Choose Standard</value>
+    </labels>
+    <labels>
+        <fullName>BvPlanPremiumTitle</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Premium Reader</shortDescription>
+        <value>Premium Reader</value>
+    </labels>
+    <labels>
+        <fullName>BvPlanPremiumBody</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Premium plan details</shortDescription>
+        <value>Everything in Standard plus premium titles, early releases, and offline packs.</value>
+    </labels>
+    <labels>
+        <fullName>BvPlanPremiumCta</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Premium CTA</shortDescription>
+        <value>Go Premium</value>
+    </labels>
+    <labels>
+        <fullName>BvBooksTitle</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Books page heading</shortDescription>
+        <value>Explore Library Collection</value>
+    </labels>
+    <labels>
+        <fullName>BvBooksSubtitle</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Books page subtitle</shortDescription>
+        <value>Discover trending titles, fresh releases, and member picks curated for every reader.</value>
+    </labels>
+    <labels>
+        <fullName>BvBooksPrimaryCta</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Books page CTA</shortDescription>
+        <value>Start Subscription</value>
+    </labels>
+    <labels>
+        <fullName>BvBookDetailSubheading</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Book detail subheading</shortDescription>
+        <value>Included with Subscription</value>
+    </labels>
+    <labels>
+        <fullName>BvBookDetailPrimaryCta</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Book detail CTA</shortDescription>
+        <value>Subscribe to Read</value>
+    </labels>
+    <labels>
+        <fullName>BvLoginHeading</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Login heading</shortDescription>
+        <value>Sign in to BookVerse</value>
+    </labels>
+    <labels>
+        <fullName>BvLoginPageTitle</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Login page title</shortDescription>
+        <value>Sign In</value>
+    </labels>
+    <labels>
+        <fullName>BvRegisterHeading</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Register heading</shortDescription>
+        <value>Create your BookVerse account</value>
+    </labels>
+    <labels>
+        <fullName>BvRegisterPageTitle</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Register page title</shortDescription>
+        <value>Create Account</value>
+    </labels>
+    <labels>
+        <fullName>BvForgotHeading</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Forgot heading</shortDescription>
+        <value>Reset your password</value>
+    </labels>
+    <labels>
+        <fullName>BvForgotPageTitle</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Forgot page title</shortDescription>
+        <value>Forgot Password</value>
+    </labels>
+
+    <labels>
+        <fullName>BvAuthForgotPassword</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Forgot password label</shortDescription>
+        <value>Forgot your password?</value>
+    </labels>
+    <labels>
+        <fullName>BvAuthLoginButton</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Login button label</shortDescription>
+        <value>Log In</value>
+    </labels>
+    <labels>
+        <fullName>BvAuthPassword</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Password field label</shortDescription>
+        <value>Password</value>
+    </labels>
+    <labels>
+        <fullName>BvAuthNotMember</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Not a member label</shortDescription>
+        <value>Not a member?</value>
+    </labels>
+    <labels>
+        <fullName>BvAuthUsername</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Username field label</shortDescription>
+        <value>Username</value>
+    </labels>
+    <labels>
+        <fullName>BvAuthEmployeeLogin</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Employee login label</shortDescription>
+        <value>Are you an employee? Log in</value>
+    </labels>
+    <labels>
+        <fullName>BvAuthAlreadyAccount</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Already account label</shortDescription>
+        <value>Already have an account?</value>
+    </labels>
+    <labels>
+        <fullName>BvAuthConfirmPassword</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Confirm password label</shortDescription>
+        <value>Confirm Password</value>
+    </labels>
+    <labels>
+        <fullName>BvAuthEmail</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Email label</shortDescription>
+        <value>Email</value>
+    </labels>
+    <labels>
+        <fullName>BvAuthFirstName</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>First name label</shortDescription>
+        <value>First Name</value>
+    </labels>
+    <labels>
+        <fullName>BvAuthLastName</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Last name label</shortDescription>
+        <value>Last Name</value>
+    </labels>
+    <labels>
+        <fullName>BvAuthCreatePassword</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Create password label</shortDescription>
+        <value>Create Password</value>
+    </labels>
+    <labels>
+        <fullName>BvAuthSignUp</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Sign up button label</shortDescription>
+        <value>Sign Up</value>
+    </labels>
+    <labels>
+        <fullName>BvAuthCancel</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Cancel button label</shortDescription>
+        <value>Cancel</value>
+    </labels>
+    <labels>
+        <fullName>BvForgotInstructions</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Forgot instructions</shortDescription>
+        <value>To reset your password, enter your username. We'll send a reset-password link to the email address associated with your account.</value>
+    </labels>
+    <labels>
+        <fullName>BvAuthReset</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Reset button label</shortDescription>
+        <value>Reset</value>
+    </labels>
+
+    <labels>
+        <fullName>BvNavBooks</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Books nav label</shortDescription>
+        <value>Books</value>
+    </labels>
+    <labels>
+        <fullName>BvSignUp</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Sign up label</shortDescription>
+        <value>Sign Up</value>
+    </labels>
+    <labels>
+        <fullName>BvHeaderSearchPlaceholder</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Header search placeholder</shortDescription>
+        <value>Search BookVerse</value>
+    </labels>
+    <labels>
+        <fullName>BvHeaderSearchIcon</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Header search icon</shortDescription>
+        <value>Search</value>
+    </labels>
+
+    <labels>
+        <fullName>BvHeaderLogoUrl</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Header logo URL</shortDescription>
+        <value>/cms/delivery/media/MCANJT6RPUQ5AFBALAJHADJD2DWY</value>
+    </labels>
+    <labels>
+        <fullName>BvHeaderLogoAlt</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Header logo alt</shortDescription>
+        <value>BookVerse logo</value>
+    </labels>
+    <labels>
+        <fullName>BvHeaderMenuToggle</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Header mobile menu button</shortDescription>
+        <value>Menu</value>
+    </labels>
+    <labels>
+        <fullName>BvHeaderTagline</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Header brand tagline</shortDescription>
+        <value>Read deeper. Learn faster. Grow daily.</value>
+    </labels>
+    <labels>
+        <fullName>BvNavLibrary</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Library nav label</shortDescription>
+        <value>Library</value>
+    </labels>
+    <labels>
+        <fullName>BvNavGenres</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Genres nav label</shortDescription>
+        <value>Genres</value>
+    </labels>
+    <labels>
+        <fullName>BvNavSubscriptions</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Subscriptions nav label</shortDescription>
+        <value>Subscriptions</value>
+    </labels>
+    <labels>
+        <fullName>BvNavCommunity</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Community nav label</shortDescription>
+        <value>Community</value>
+    </labels>
+    <labels>
+        <fullName>BvNavSupport</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Support nav label</shortDescription>
+        <value>Support</value>
+    </labels>
+    <labels>
+        <fullName>BvNavAbout</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>About nav label</shortDescription>
+        <value>About</value>
+    </labels>
+    <labels>
+        <fullName>BvNavAllBooks</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>All books nav label</shortDescription>
+        <value>All Books</value>
+    </labels>
+    <labels>
+        <fullName>BvNavNewArrivals</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>New arrivals nav label</shortDescription>
+        <value>New Arrivals</value>
+    </labels>
+    <labels>
+        <fullName>BvNavTopRated</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Top rated nav label</shortDescription>
+        <value>Top Rated</value>
+    </labels>
+    <labels>
+        <fullName>BvNavFantasy</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Fantasy nav label</shortDescription>
+        <value>Fantasy</value>
+    </labels>
+    <labels>
+        <fullName>BvNavMystery</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Mystery nav label</shortDescription>
+        <value>Mystery</value>
+    </labels>
+    <labels>
+        <fullName>BvNavRomance</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Romance nav label</shortDescription>
+        <value>Romance</value>
+    </labels>
+    <labels>
+        <fullName>BvNavBusiness</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Business nav label</shortDescription>
+        <value>Business</value>
+    </labels>
+    <labels>
+        <fullName>BvNavStarterPlan</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Starter plan nav label</shortDescription>
+        <value>Starter Plan</value>
+    </labels>
+    <labels>
+        <fullName>BvNavStandardPlan</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Standard plan nav label</shortDescription>
+        <value>Standard Plan</value>
+    </labels>
+    <labels>
+        <fullName>BvNavPremiumPlan</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Premium plan nav label</shortDescription>
+        <value>Premium Plan</value>
+    </labels>
+    <labels>
+        <fullName>BvNavReaderClub</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Reader club nav label</shortDescription>
+        <value>Reader Club</value>
+    </labels>
+    <labels>
+        <fullName>BvNavReviews</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Reviews nav label</shortDescription>
+        <value>Reviews</value>
+    </labels>
+    <labels>
+        <fullName>BvNavHelpCenter</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Help center nav label</shortDescription>
+        <value>Help Center</value>
+    </labels>
+    <labels>
+        <fullName>BvNavContact</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Contact nav label</shortDescription>
+        <value>Contact Us</value>
+    </labels>
+    <labels>
+        <fullName>BvNavAboutUs</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>About us nav label</shortDescription>
+        <value>About Us</value>
+    </labels>
+    <labels>
+        <fullName>BvNavCareers</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Careers nav label</shortDescription>
+        <value>Careers</value>
+    </labels>
+    <labels>
+        <fullName>BvNavMyLibrary</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>My library nav label</shortDescription>
+        <value>My Library</value>
+    </labels>
+    <labels>
+        <fullName>BvSubscriptionModalHeading</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Subscription modal heading</shortDescription>
+        <value>Choose your BookVerse plan</value>
+    </labels>
+    <labels>
+        <fullName>BvSubscriptionModalSubheading</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Subscription modal subheading</shortDescription>
+        <value>Start with the plan that matches your reading goals.</value>
+    </labels>
+    <labels>
+        <fullName>BvPlanStarterPrice</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Starter plan price</shortDescription>
+        <value>$9/month</value>
+    </labels>
+    <labels>
+        <fullName>BvPlanStandardPrice</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Standard plan price</shortDescription>
+        <value>$19/month</value>
+    </labels>
+    <labels>
+        <fullName>BvPlanPremiumPrice</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Premium plan price</shortDescription>
+        <value>$29/month</value>
+    </labels>
+    <labels>
+        <fullName>BvSelfRegHeading</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Self registration heading</shortDescription>
+        <value>Create your reading account</value>
+    </labels>
+    <labels>
+        <fullName>BvSelfRegSubheading</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Self registration subheading</shortDescription>
+        <value>Sign up once and continue reading on all your devices.</value>
+    </labels>
+    <labels>
+        <fullName>BvSelfRegPasswordMismatch</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Password mismatch text</shortDescription>
+        <value>Password and Confirm Password must match.</value>
+    </labels>
+    <labels>
+        <fullName>BvSelfRegSuccess</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Self registration success</shortDescription>
+        <value>Registration details captured</value>
+    </labels>
+    <labels>
+        <fullName>BvOpportunityHeading</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Opportunity panel heading</shortDescription>
+        <value>Subscription Opportunity</value>
+    </labels>
+    <labels>
+        <fullName>BvOpportunitySubheading</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Opportunity panel subheading</shortDescription>
+        <value>Create and track subscription pipeline from Experience Cloud.</value>
+    </labels>
+    <labels>
+        <fullName>BvOpportunityCreate</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Create opportunity action</shortDescription>
+        <value>Create Opportunity</value>
+    </labels>
+    <labels>
+        <fullName>BvOpportunityCreated</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Opportunity created message</shortDescription>
+        <value>Opportunity created</value>
+    </labels>
+    <labels>
+        <fullName>BvLandingEyebrow</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Landing eyebrow</shortDescription>
+        <value>BookVerse Premium Reading</value>
+    </labels>
+    <labels>
+        <fullName>BvLandingTitle</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Landing page title</shortDescription>
+        <value>Read, subscribe, and grow your personal library</value>
+    </labels>
+    <labels>
+        <fullName>BvLandingBody</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Landing page body</shortDescription>
+        <value>BookVerse combines curated collections, easy subscriptions, and seamless reading progress tracking.</value>
+    </labels>
+    <labels>
+        <fullName>BvLandingPrimaryCta</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Landing primary CTA</shortDescription>
+        <value>View Plans</value>
+    </labels>
+    <labels>
+        <fullName>BvLandingSecondaryCta</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Landing secondary CTA</shortDescription>
+        <value>Browse Library</value>
+    </labels>
+    <labels>
+        <fullName>BvSubscriptionSelected</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Subscription selected toast</shortDescription>
+        <value>Plan selected</value>
+    </labels>
+    <labels>
+        <fullName>BvUserPageHeading</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>User page heading</shortDescription>
+        <value>Reader Dashboard</value>
+    </labels>
+    <labels>
+        <fullName>BvUserPageSubheading</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>User page subheading</shortDescription>
+        <value>Track your subscription and reading activity.</value>
+    </labels>
+    <labels>
+        <fullName>BvUserActivePlan</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>User active plan label</shortDescription>
+        <value>Active Plan</value>
+    </labels>
+    <labels>
+        <fullName>BvUserActivePlanValue</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>User active plan value</shortDescription>
+        <value>Standard Reader</value>
+    </labels>
+    <labels>
+        <fullName>BvUserBooksRead</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>User books read label</shortDescription>
+        <value>Books Read This Month</value>
+    </labels>
+    <labels>
+        <fullName>BvUserSavedTitles</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>User saved titles label</shortDescription>
+        <value>Saved Titles</value>
+    </labels>
+    <labels>
+        <fullName>BvSearchPageHeading</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Search page heading</shortDescription>
+        <value>Search the BookVerse Library</value>
+    </labels>
+    <labels>
+        <fullName>BvSearchPageSubheading</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Search page subheading</shortDescription>
+        <value>Find titles by name, author, or genre.</value>
+    </labels>
+    <labels>
+        <fullName>BvSearchLabel</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Search input label</shortDescription>
+        <value>Search Books</value>
+    </labels>
+    <labels>
+        <fullName>BvSearchPlaceholder</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Search input placeholder</shortDescription>
+        <value>Type a title, author, or genre</value>
+    </labels>
+    <labels>
+        <fullName>BvSearchNoResults</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>No search results text</shortDescription>
+        <value>No books found for your search.</value>
+    </labels>
+    <labels>
+        <fullName>BvHomeSubscribeSuccessTitle</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Subscription success title</shortDescription>
+        <value>Subscription Started</value>
+    </labels>
+    <labels>
+        <fullName>BvHomeSubscribeSuccessMessage</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Subscription success message</shortDescription>
+        <value>Your subscription has been created successfully.</value>
+    </labels>
+    <labels>
+        <fullName>BvHomeSubscribeErrorTitle</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Subscription error title</shortDescription>
+        <value>Subscription Failed</value>
+    </labels>
+    <labels>
+        <fullName>BvHomeSubscribeMissingProduct</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Missing active product message</shortDescription>
+        <value>No active subscription product is available yet.</value>
+    </labels>
+    <labels>
+        <fullName>BvHomeSubscribeConfirmAction</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Confirm subscription action</shortDescription>
+        <value>Confirm Subscription</value>
+    </labels>
+    <labels>
+        <fullName>BvHomeSubscribeNow</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Subscription card CTA</shortDescription>
+        <value>Subscribe Now</value>
+    </labels>
+    <labels>
+        <fullName>BvHeaderSearchGo</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Header search submit</shortDescription>
+        <value>Go</value>
+    </labels>
+    <labels>
+        <fullName>BvHeaderProfile</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Header profile action</shortDescription>
+        <value>Profile</value>
+    </labels>
+    <labels>
+        <fullName>BvHeaderLogout</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Header logout action</shortDescription>
+        <value>Logout</value>
+    </labels>
+    <labels>
+        <fullName>BvHeaderNoActiveSubscription</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Header no active subscription text</shortDescription>
+        <value>No active subscription</value>
+    </labels>
+    <labels>
+        <fullName>BvUserHeroKicker</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>User page hero kicker</shortDescription>
+        <value>Reader Workspace</value>
+    </labels>
+    <labels>
+        <fullName>BvUserHeroTitle</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>User page hero title</shortDescription>
+        <value>Manage your BookVerse membership and profile in one place.</value>
+    </labels>
+    <labels>
+        <fullName>BvUserHeroBody</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>User page hero body</shortDescription>
+        <value>Keep your account current, confirm your subscription details, and stay ready for your next reading session.</value>
+    </labels>
+    <labels>
+        <fullName>BvUserRenewsPrefix</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>User renews pill prefix</shortDescription>
+        <value>Renews</value>
+    </labels>
+    <labels>
+        <fullName>BvUserMetricPlan</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>User metric plan label</shortDescription>
+        <value>Plan</value>
+    </labels>
+    <labels>
+        <fullName>BvUserMetricAmount</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>User metric amount label</shortDescription>
+        <value>Amount</value>
+    </labels>
+    <labels>
+        <fullName>BvUserMetricBilling</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>User metric billing label</shortDescription>
+        <value>Billing</value>
+    </labels>
+    <labels>
+        <fullName>BvUserMetricPayment</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>User metric payment label</shortDescription>
+        <value>Payment</value>
+    </labels>
+    <labels>
+        <fullName>BvUserNotesTitle</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>User notes section title</shortDescription>
+        <value>Reading account notes</value>
+    </labels>
+    <labels>
+        <fullName>BvUserSubscriptionSectionTitle</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>User subscription section title</shortDescription>
+        <value>Current Subscription</value>
+    </labels>
+    <labels>
+        <fullName>BvUserSubscriptionSectionBody</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>User subscription section subtitle</shortDescription>
+        <value>Your active BookVerse plan details and renewal timeline.</value>
+    </labels>
+    <labels>
+        <fullName>BvUserNoActivePlanLabel</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>User no active plan panel label</shortDescription>
+        <value>Subscription</value>
+    </labels>
+    <labels>
+        <fullName>BvUserNoActivePlanValue</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>User no active plan panel value</shortDescription>
+        <value>No active subscription</value>
+    </labels>
+    <labels>
+        <fullName>BvUserProfileSectionTitle</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>User profile form title</shortDescription>
+        <value>Profile Details</value>
+    </labels>
+    <labels>
+        <fullName>BvUserProfileSectionBody</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>User profile form subtitle</shortDescription>
+        <value>Update your core account details used for login, communication, and support.</value>
+    </labels>
+    <labels>
+        <fullName>BvUserSaveChanges</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>User save button label</shortDescription>
+        <value>Save Changes</value>
+    </labels>
+    <labels>
+        <fullName>BvUserToastProfileUpdatedTitle</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>User profile updated toast title</shortDescription>
+        <value>Profile updated</value>
+    </labels>
+    <labels>
+        <fullName>BvUserToastProfileUpdatedMessage</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>User profile updated toast message</shortDescription>
+        <value>Your changes have been saved.</value>
+    </labels>
+    <labels>
+        <fullName>BvUserToastProfileSaveFailedTitle</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>User profile save failed toast title</shortDescription>
+        <value>Save failed</value>
+    </labels>
+    <labels>
+        <fullName>BvUserToastImageUploadedTitle</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>User image uploaded toast title</shortDescription>
+        <value>Image uploaded</value>
+    </labels>
+    <labels>
+        <fullName>BvUserToastImageUploadedMessage</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>User image uploaded toast message</shortDescription>
+        <value>Your profile image has been uploaded.</value>
+    </labels>
+    <labels>
+        <fullName>BvUserToastImageUploadInfoTitle</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>User image upload info toast title</shortDescription>
+        <value>No image uploaded</value>
+    </labels>
+    <labels>
+        <fullName>BvUserToastImageUploadInfoMessage</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>User image upload info toast message</shortDescription>
+        <value>Please choose an image file to continue.</value>
+    </labels>
+    <labels>
+        <fullName>BvUserGenericError</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>User generic error message</shortDescription>
+        <value>Something went wrong.</value>
+    </labels>
+    <labels>
+        <fullName>BvUserNoActivePlan</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>User no active plan text</shortDescription>
+        <value>No active plan</value>
+    </labels>
+    <labels>
+        <fullName>BvUserNotActive</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>User not active status text</shortDescription>
+        <value>Not active</value>
+    </labels>
+    <labels>
+        <fullName>BvUserAddPhone</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>User add phone placeholder</shortDescription>
+        <value>Add a phone number</value>
+    </labels>
+    <labels>
+        <fullName>BvUserProfileLoadError</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>User profile load error</shortDescription>
+        <value>Your profile details could not be loaded.</value>
+    </labels>
+    <labels>
+        <fullName>BvUserDisplayNameFallback</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>User display name fallback</shortDescription>
+        <value>BookVerse Reader</value>
+    </labels>
+    <labels>
+        <fullName>BvUserAvatarFallbackAlt</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>User avatar fallback alt</shortDescription>
+        <value>Default avatar</value>
+    </labels>
+    <labels>
+        <fullName>BvUserFirstNameLabel</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>User first name field label</shortDescription>
+        <value>First Name</value>
+    </labels>
+    <labels>
+        <fullName>BvUserLastNameLabel</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>User last name field label</shortDescription>
+        <value>Last Name</value>
+    </labels>
+    <labels>
+        <fullName>BvUserEmailLabel</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>User email field label</shortDescription>
+        <value>Email</value>
+    </labels>
+    <labels>
+        <fullName>BvUserPhoneLabel</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>User phone field label</shortDescription>
+        <value>Phone</value>
+    </labels>
+    <labels>
+        <fullName>BvUserHighlight1Title</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>User highlight 1 title</shortDescription>
+        <value>Stay on your reading pace</value>
+    </labels>
+    <labels>
+        <fullName>BvUserHighlight1Body</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>User highlight 1 body</shortDescription>
+        <value>Your profile and plan details work together to keep reading uninterrupted across devices.</value>
+    </labels>
+    <labels>
+        <fullName>BvUserHighlight2Title</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>User highlight 2 title</shortDescription>
+        <value>Membership, clearly visible</value>
+    </labels>
+    <labels>
+        <fullName>BvUserHighlight2Body</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>User highlight 2 body</shortDescription>
+        <value>See plan status, billing cycle, and renewal date in one clean place.</value>
+    </labels>
+    <labels>
+        <fullName>BvUserHighlight3Title</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>User highlight 3 title</shortDescription>
+        <value>Support-ready account</value>
+    </labels>
+    <labels>
+        <fullName>BvUserHighlight3Body</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>User highlight 3 body</shortDescription>
+        <value>Accurate contact details help BookVerse send updates and account support responses faster.</value>
+    </labels>
+    <labels>
+        <fullName>BvUserUploadedImageDefaultName</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>User uploaded image default name</shortDescription>
+        <value>Profile image</value>
+    </labels>
+    <labels>
+        <fullName>BvHeaderCloseNavigation</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Header close navigation text</shortDescription>
+        <value>Close navigation</value>
+    </labels>
+    <labels>
+        <fullName>BvHeaderExpandSection</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Header expand section text</shortDescription>
+        <value>Expand section</value>
+    </labels>
+    <labels>
+        <fullName>BvHeaderDefaultAvatarAlt</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Header default avatar alt</shortDescription>
+        <value>Default avatar</value>
+    </labels>
+    <labels>
+        <fullName>BvHeaderActiveStatus</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Header active status fallback</shortDescription>
+        <value>Active</value>
+    </labels>
+    <labels>
+        <fullName>BvHeaderUserInitialFallback</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Header user initials fallback</shortDescription>
+        <value>B</value>
+    </labels>
+    <labels>
+        <fullName>BvHeaderUserFallbackName</fullName>
+        <categories>BookVerse</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Header user fallback name</shortDescription>
+        <value>BookVerse Reader</value>
+    </labels>
+</CustomLabels>
+

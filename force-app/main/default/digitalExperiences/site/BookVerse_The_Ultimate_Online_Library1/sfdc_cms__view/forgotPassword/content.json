@@ -1,0 +1,109 @@
+{
+  "type" : "sfdc_cms__view",
+  "title" : "Forgot Password",
+  "contentBody" : {
+    "component" : {
+      "children" : [ {
+        "children" : [ {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "none",
+            "dxpStyle" : { },
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "none",
+            "sectionColumnGutterWidth" : "0rem",
+            "sectionConfig" : "{\"UUID\":\"3a807133-93a9-4f8c-a376-f878d1e219d0\",\"columns\":[{\"UUID\":\"ba49b086-52e0-464f-8e59-a60f99c9d04c\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":null}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "dxpStyle" : { },
+                "text" : "{!Label.c.BvForgotHeading}",
+                "textAlign" : "center",
+                "textDisplayInfo" : "{\"textStyle\":\"heading-medium\",\"headingTag\":\"h1\",\"enableOverride\":false}"
+              },
+              "definition" : "dxp_base:textBlock",
+              "id" : "4f557404-b396-4b6f-959e-2945d23cdaca",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "dxpStyle" : { },
+                "text" : "We'll help you get back into BookVerse quickly so you can return to your reading.",
+                "textAlign" : "center",
+                "textDisplayInfo" : "{\"textStyle\":\"body-regular\",\"headingTag\":\"p\",\"enableOverride\":true}"
+              },
+              "definition" : "dxp_base:textBlock",
+              "id" : "cc77513f-f3e0-40ef-a92f-e5020cbfdbf9",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "alignment" : "center",
+                "dxpStyle" : { },
+                "imageInfo" : "",
+                "imageInfoMobile" : "",
+                "logoWidth" : 120
+              },
+              "definition" : "dxp_content_layout:siteLogo",
+              "id" : "3ee1c13f-bbda-4cbf-8071-e72e6e7fdc8b",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "cancelButtonLabel" : "{!Label.c.BvAuthCancel}",
+                "checkEmailUrl" : "./CheckPasswordResetEmail",
+                "dxpStyle" : { },
+                "instructionsLabel" : "{!Label.c.BvForgotInstructions}",
+                "submitButtonLabel" : "{!Label.c.BvAuthReset}",
+                "titleLabel" : "{!Label.c.BvForgotHeading}",
+                "usernameLabel" : "{!Label.c.BvAuthUsername}"
+              },
+              "definition" : "community_login:forgotPassword",
+              "id" : "58fbad29-269c-484a-a1a4-c464e3686963",
+              "type" : "component"
+            } ],
+            "id" : "ba49b086-52e0-464f-8e59-a60f99c9d04c",
+            "name" : "col1",
+            "title" : "Column 1",
+            "type" : "region"
+          } ],
+          "customCssClasses" : "bv-auth-section bv-auth-forgot",
+          "definition" : "community_layout:section",
+          "id" : "3a807133-93a9-4f8c-a376-f878d1e219d0",
+          "type" : "component"
+        } ],
+        "id" : "e8fbc77a-a3ee-4fdf-88d5-3087bc38d3a6",
+        "name" : "content",
+        "title" : "Content",
+        "type" : "region"
+      }, {
+        "children" : [ {
+          "attributes" : {
+            "customHeadTags" : "",
+            "description" : "",
+            "dxpStyle" : { },
+            "pageTitle" : "{!Label.c.BvForgotPageTitle}",
+            "recordId" : "{!recordId}"
+          },
+          "definition" : "community_builder:seoAssistant",
+          "id" : "ef77908e-2a9a-4480-a609-f6b9a7c149af",
+          "type" : "component"
+        } ],
+        "id" : "4cbf79f9-8160-441f-a370-4ad0a33bc929",
+        "name" : "sfdcHiddenRegion",
+        "title" : "sfdcHiddenRegion",
+        "type" : "region"
+      } ],
+      "definition" : "community_layout:sldsFlexibleLayout",
+      "id" : "d63c5151-d85a-427b-9d03-80dd4d7aa7b7",
+      "type" : "component"
+    },
+    "dataProviders" : [ ],
+    "themeLayoutType" : "Inner",
+    "viewType" : "forgot-password"
+  },
+  "urlName" : "forgot-password"
+}
